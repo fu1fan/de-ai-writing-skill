@@ -1,0 +1,4 @@
+interface:
+  display_name: "双语去 AI 味写作"
+  short_description: "定位中英文草稿里的 AI 腔，并改写成更像具体作者的表达"
+  default_prompt: "Use $de-ai-writing to review this Chinese or English draft and make it read like a real person wrote it."
